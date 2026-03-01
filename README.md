@@ -3,6 +3,13 @@
 ## Project Overview
 This project builds a Grammar Scoring Engine that predicts grammar scores (0–5) from spoken audio samples. The model analyzes speech recordings and estimates grammar quality based on extracted audio features.
 
+#Model Performance
+Validation RMSE: 0.67
+Pearson Correlation: 0.56
+
+Model Used: RandomForestRegressor
+Feature Engineering: MFCC, Chroma, Spectral Contrast, RMS, ZCR
+
 ## Objective
 The objective of this project is to develop a machine learning model that can evaluate spoken grammar automatically using audio processing techniques.
 
